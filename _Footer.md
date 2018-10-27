@@ -1,1 +1,0 @@
-2018 © Stephan Baum-Harvey.All Right Reserved.
