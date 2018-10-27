@@ -1,0 +1,4 @@
+# Commands
+
+* /staffmode
+* /staffmode update
