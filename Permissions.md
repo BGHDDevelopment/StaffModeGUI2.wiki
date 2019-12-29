@@ -1,10 +1,10 @@
 # Command Permisions
 
-* staffmodegui2.open
-* staffmodegui2.help
-* staffmodegui2.about
-* staffmodegui2.update
-* staffmodegui2.reload
+* staffmodegui.open
+* staffmodegui.help
+* staffmodegui.about
+* staffmodegui.update
+* staffmodegui.reload
 
 ## Menu Perms
 
