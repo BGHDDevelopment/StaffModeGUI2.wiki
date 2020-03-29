@@ -2,6 +2,8 @@
 
 # Welcome to the StaffModeGUI2 wiki!
 
+Edit: this wiki is now discontinued please use https://wiki.bghddevelopment.com/books/staffmodegui2
+
 **Here you can find:**
 
 Permissions, 
